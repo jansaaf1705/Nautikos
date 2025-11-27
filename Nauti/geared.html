@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/Logo.jpg">
+    <title>Bulk Carriers - Nautikos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- MAIN NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/Logo.jpg" alt="Nautikos Logo">
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="#fleet">Services</a>
+            <a href="#overview">About Us</a>
+            <a href="#">Operations</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </header>
+
+    <!-- SECOND NAVBAR (CATEGORY BAR) -->
+    <nav class="second-navbar">
+        <ul class="second-menu">
+
+            <!-- Tanker -->
+            <li class="second-item dropdown">
+                <a href="tanker.html">Tanker</a>
+                <ul class="submenu">
+                    <li><a href="lng.html">LNG</a></li>
+                    <li><a href="chemical.html">Chemical / Product</a></li>
+                    <li><a href="bunker.html">Bunker Tankers</a></li>
+                    <li><a href="crude.html">Crude Oil</a></li>
+                    <li><a href="lpg.html">LPG</a></li>
+                </ul>
+            </li>
+
+             <!-- Bulk -->
+<li class="second-item"><a href="bulk-carriers.html">Bulk Carriers</a></li>
+
+            <!-- Container -->
+            <li class="second-item dropdown">
+                <a href="container.html">Container Ship</a>
+        
+                <ul class="submenu">
+                    <li><a href="geared.html">Geared</a></li>
+                    <li><a href="gearless.html">Gearless</a></li>
+                </ul>
+            </li>
+
+            <!-- MPP -->
+            <li class="second-item"><a href="mpp.html">MPP</a></li>
+
+            <!-- RORO -->
+            <li class="second-item"><a href="roro.html">RORO Ships</a></li>
+
+            <!-- Passenger -->
+            <li class="second-item"><a href="passenger.html">Passenger</a></li>
+
+            <!-- Demolition -->
+            <li class="second-item"><a href="demolition.html">Demolition</a></li>
+
+            <!-- MISC -->
+            <li class="second-item dropdown">
+                <a href="misc.html">MISC</a>
+                <ul class="submenu">
+                    <li><a href="offshore.html">Offshore</a></li>
+                    <li><a href="livestock.html">Livestock Carrier</a></li>
+                </ul>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- BULK CARRIERS SECTION -->
+    <section class="ships-section">
+        <div class="ships-header">
+            <h2>Container Ships for Sale</h2>
+            <div class="view-options">
+                <button id="gridView" class="active"><i class="fas fa-th"></i> Grid</button>
+                <button id="listView"><i class="fas fa-list"></i> List</button>
+            </div>
+        </div>
+
+        <div id="shipsContainer" class="ships-grid">
+            <!-- Bulk carriers will be injected via JS (bulk.js) -->
+        </div>
+
+        <div class="pagination">
+            <button id="prevPage">Prev</button>
+            <span id="currentPage">1</span>
+            <button id="nextPage">Next</button>
+        </div>
+    </section>
+
+    <script src="geared.js"></script> <!-- Separate JS file for bulk carriers -->
+    <script>
+        function toggleMenu() {
+            document.getElementById("navLinks").classList.toggle("active");
+        }
+
+        // GRID / LIST TOGGLE
+        const shipsContainer = document.getElementById("shipsContainer");
+        document.getElementById("gridView").addEventListener("click", () => {
+            shipsContainer.classList.add("ships-grid");
+            shipsContainer.classList.remove("ships-list");
+        });
+        document.getElementById("listView").addEventListener("click", () => {
+            shipsContainer.classList.add("ships-list");
+            shipsContainer.classList.remove("ships-grid");
+        });
+    </script>
+</body>
+</html>

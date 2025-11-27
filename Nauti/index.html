@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/Logo.jpg">
+    <title>Nautikos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+     
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/Logo.jpg" alt="Nautikos Logo">
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#">Home</a>
+            <a href="#fleet">Services</a>
+            <a href="#overview">About Us</a>
+            <a href="#">Operations</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="menu-icon" onclick="toggleMenu()">
+            ☰
+        </div>
+        
+    </header>
+    
+<!-- SECOND NAVBAR (CATEGORY BAR) -->
+<nav class="second-navbar">
+    <ul class="second-menu">
+
+        <!-- Tanker -->
+<li class="second-item dropdown">
+    <a href="tanker.html">Tanker</a> <!-- Click on Tanker = All Tankers -->
+    <ul class="submenu">
+        <li><a href="lng.html">LNG</a></li>
+        <li><a href="chemical.html">Chemical / Product</a></li>
+        <li><a href="bunker.html">Bunker Tankers</a></li>
+        <li><a href="crude.html">Crude Oil</a></li>
+        <li><a href="lpg.html">LPG</a></li>
+    </ul>
+</li>
+
+
+     <!-- Bulk -->
+<li class="second-item"><a href="bulk-carriers.html">Bulk Carriers</a></li>
+
+   <!-- Container -->
+            <li class="second-item dropdown">
+                <a href="container.html">Container Ship</a>
+        
+                <ul class="submenu">
+                    <li><a href="geared.html">Geared</a></li>
+                    <li><a href="gearless.html">Gearless</a></li>
+                </ul>
+            </li>
+
+       <!-- MPP -->
+            <li class="second-item"><a href="mpp.html">MPP</a></li>
+
+            <!-- RORO -->
+            <li class="second-item"><a href="roro.html">RORO Ships</a></li>
+
+            <!-- Passenger -->
+            <li class="second-item"><a href="passenger.html">Passenger</a></li>
+
+            <!-- Demolition -->
+            <li class="second-item"><a href="demolition.html">Demolition</a></li>
+
+            <!-- MISC -->
+            <li class="second-item dropdown">
+                <a href="misc.html">MISC</a>
+                <ul class="submenu">
+                    <li><a href="offshore.html">Offshore</a></li>
+                    <li><a href="livestock.html">Livestock Carrier</a></li>
+            </ul>
+        </li>
+
+    </ul>
+</nav>
+<section class="hero">
+    <img src="images/Hero.jpg" alt="Nautikos Hero Image">
+</section>
+<section id="fleet" class="fleet-layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="fleet-sidebar">
+        <h3>Services</h3>
+
+        <ul class="fleet-menu">
+
+            <li class="menu-item expandable">
+                <span class="toggle">Tanker </span>
+                <ul class="submenu">
+                    <li>LNG</li>
+                    <li>Chemical / Product Tankers</li>
+                    <li>Bunker Tankers</li>
+                    <li>Crude Oil Tanker</li>
+                    <li>LPG</li>
+                </ul>
+            </li>
+
+            <li class="menu-item">Bulk Carriers</li>
+
+            <li class="menu-item expandable">
+                <span class="toggle">Container Ship </span>
+                <ul class="submenu">
+                    <li>Geared</li>
+                    <li>Gearless</li>
+                </ul>
+            </li>
+
+            <li class="menu-item">MPP</li>
+            <li class="menu-item">RORO Ship</li>
+            <li class="menu-item">Passenger</li>
+            <li class="menu-item">Demolition</li>
+
+            <li class="menu-item expandable">
+                <span class="toggle">MISC </span>
+                <ul class="submenu">
+                    <li>Offshore</li>
+                    <li>Livestock Carrier</li>
+                </ul>
+            </li>
+        </ul>
+    </aside>
+
+    <!-- RIGHT CONTENT -->
+    <div class="fleet-content">
+        <h2>Explore Our Services</h2>
+        <p><b>Select a category from the left to view available vessel types.</b></p>
+
+        <div class="fleet-placeholder">
+            <img src="images/fleet.jpg" alt="Fleet Image">
+        </div>
+    </div>
+
+</section>
+
+
+<section id="overview" class="overview-section">
+    <div class="overview-container">
+
+        <!-- Left Side Text -->
+        <div class="overview-text">
+            <h2>About Us</h2>
+            <p>
+                We are a shipbroking company specializing in the sale and purchase (S&P) of vessels
+                across global markets. Since 2020, we have been committed to delivering reliable
+                maritime solutions, strong market insights, and seamless execution for shipowners
+                and investors.
+            </p>
+            <p>
+                Active globally, we operate from key maritime hubs including Dubai (UAE), Singapore,
+                Africa, and London, allowing us to stay closely connected to major shipping routes
+                and to offer responsive, informed support across time zones.
+            </p>
+            <p>
+                Driven by professionalism, integrity, and a deep understanding of the maritime
+                industry, we provide tailored S&P solutions backed by transparent communication and
+                trusted advisory. Our team remains dedicated to excellence, innovation, and
+                long-term partnerships within the global shipping community.
+            </p>
+        </div>
+
+        <!-- Right Side Image -->
+        <div class="overview-image">
+            <img src="images/overview.jpg" alt="Nautikos Overview">
+        </div>
+
+    </div>
+</section>
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<section id="services" class="services-section">
+    <h2 class="section-title">Our Operations</h2>
+
+    <div class="services-grid">
+        <!-- SERVICE 1 -->
+        <div class="service-card">
+            <i class="fas fa-ship service-icon"></i>
+            <h3>Vessel Operations</h3>
+            <p>Complete end-to-end support for vessel movement, compliance, port coordination, and logistics.</p>
+        </div>
+
+        <!-- SERVICE 2 -->
+        <div class="service-card">
+            <i class="fas fa-handshake service-icon"></i>
+            <h3>Chartering Assistance</h3>
+            <p>Expert chartering solutions for tankers, bulk carriers, and containers with global route planning.</p>
+        </div>
+
+        <!-- SERVICE 3 -->
+        <div class="service-card">
+            <i class="fas fa-user-tie service-icon"></i>
+            <h3>Marine Consultancy</h3>
+            <p>Professional advisory on maritime operations, audits, compliance, and risk management.</p>
+        </div>
+
+        <!-- SERVICE 4 -->
+        <div class="service-card">
+            <i class="fas fa-users service-icon"></i>
+            <h3>Crew Management</h3>
+            <p>Recruitment, onboarding, training, and deployment of certified marine crew worldwide.</p>
+        </div>
+
+        <!-- SERVICE 5 -->
+        <div class="service-card">
+            <i class="fas fa-tools service-icon"></i>
+            <h3>Technical Management</h3>
+            <p>Maintenance planning, machinery inspections, and full technical supervision of fleets.</p>
+        </div>
+
+        <!-- SERVICE 6 -->
+        <div class="service-card">
+            <i class="fas fa-warehouse service-icon"></i>
+            <h3>Port Logistics Support</h3>
+            <p>Smooth cargo handling, berthing arrangements, documentation, and stevedoring coordination.</p>
+        </div>
+    </div>
+</section>
+<section id="privacy-policy" class="privacy-section">
+    <div class="privacy-container">
+        <h2>Privacy Policy</h2>
+        <p>
+            At Nautikos, your privacy is important to us. We are committed to protecting
+            the personal information you provide while using our services.
+        </p>
+        <p>
+            We collect information that you voluntarily provide to us, such as when
+            contacting us or submitting inquiries. This information is used solely for
+            providing better services and improving your experience.
+        </p>
+        <p>
+            We do not sell or share your personal information with third parties, except
+            as required by law or necessary to provide our services. We implement strict
+            security measures to safeguard your data.
+        </p>
+        <p>
+            By using our website, you consent to the collection and use of your
+            information as described in this Privacy Policy. We encourage you to review
+            this policy periodically for any updates.
+        </p>
+    </div>
+</section>
+
+<section id="terms-service" class="terms-section">
+    <div class="terms-container">
+        <h2>Terms of Service</h2>
+        <p>
+            By accessing and using Nautikos’ website and services, you agree to comply 
+            with these Terms of Service. Please read them carefully.
+        </p>
+        <p>
+            All content provided on this website, including text, graphics, logos, and 
+            images, is for informational purposes only. You may not reproduce, distribute, 
+            or use any content without prior written permission from Nautikos.
+        </p>
+        <p>
+            You agree to use our services responsibly and not engage in activities that 
+            could harm the website, other users, or Nautikos’ business operations.
+        </p>
+        <p>
+            Nautikos reserves the right to modify these Terms of Service at any time. 
+            Continued use of the website constitutes acceptance of any changes. We encourage 
+            you to review these terms periodically.
+        </p>
+        <p>
+            By using our website and services, you also agree to comply with applicable laws 
+            and regulations in your jurisdiction.
+        </p>
+    </div>
+</section>
+<section id="contact" class="contact-section">
+    <div class="contact-container">
+        <h2>Contact Us</h2>
+
+        <div class="contact-grid">
+
+            <!-- ONLY LONDON OFFICE + MAP -->
+            <div class="contact-offices">
+
+                <div class="office">
+                    <h3>London, UK</h3>
+                    <p>
+                        123 Maritime St, London<br>
+                        Phone: +44 XXXX XXX<br>
+                        Email: london@nautikos.com
+                    </p>
+
+                    <!-- London Map -->
+                    <div class="map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19801.61621231241!2d-0.127758!3d51.507350!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487603518f5afef9%3A0xacf6d1e5cdfbb6a!2sLondon!5e0!3m2!1sen!2suk!4v1700000000000"
+                            width="100%" height="250"
+                            style="border:0;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="social-icons">
+                    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+      <!-- CONTACT FORM --> <div class="contact-form"> <form action="#" method="POST"> <label for="name">Name</label> <input type="text" id="name" name="name" placeholder="Your Name" required> <label for="email">Email</label> <input type="email" id="email" name="email" placeholder="Your Email" required> <label for="subject">Subject</label> <input type="text" id="subject" name="subject" placeholder="Subject" required> <label for="message">Message</label> <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea> <button type="submit">Send Message</button> </form> </div>
+    </div>
+</section>
+<!-- WHY CHOOSE US SECTION -->
+<section class="choose-us-section">
+    <div class="choose-us-container">
+        <h2>Why Choose Us?</h2>
+        <div class="choose-us-grid">
+            <div class="choose-card">
+                <div class="choose-icon">🌐</div>
+                <h3>Global Marine Expertise</h3>
+                <p>We have extensive experience across ports and shipping operations worldwide.</p>
+            </div>
+            <div class="choose-card">
+                <div class="choose-icon">⏱️</div>
+                <h3>24/7 Operations</h3>
+                <p>Our team ensures round-the-clock monitoring and support for all marine operations.</p>
+            </div>
+            <div class="choose-card">
+                <div class="choose-icon">✅</div>
+                <h3>Trusted & Reliable</h3>
+                <p>Trusted by leading shipping companies for safe and efficient service delivery.</p>
+            </div>
+            <div class="choose-card">
+                <div class="choose-icon">⚓</div>
+                <h3>Safety Standards</h3>
+                <p>We prioritize safety and compliance in every operation we handle.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-about">
+            <h3>Nautikos</h3>
+            <p><b> Shipbrokers Since 2020 | Sale, Purchase & Chartering Excellence</b></p>
+        </div>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#fleet">Services</a></li>
+                <li><a href="#services">Operations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>Email: info@nautikos.com</p>
+            <p>Phone: +44 XXXX XXX</p>
+            <p>Address: London , UK</p>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2025 Nautikos. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+<button id="backToTop" title="Back to Top">⬆</button>
+
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navLinks").classList.toggle("active");
+        }
+        // Sidebar expandable menu
+document.querySelectorAll('.expandable').forEach(item => {
+    item.addEventListener('click', () => {
+        item.classList.toggle('active');
+    });
+});
+
+/* Show button on scroll */
+window.onscroll = function() {
+    var btn = document.getElementById("backToTop");
+    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        btn.style.display = "block";
+    } else {
+        btn.style.display = "none";
+    }
+};
+
+/* Smooth scroll on click */
+document.getElementById('backToTop').addEventListener('click', function() {
+    window.scrollTo({top:0, behavior:'smooth'});
+});
+
+
+
+    </script>
+</body>
+</html>
